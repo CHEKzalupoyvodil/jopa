@@ -22,6 +22,11 @@ namespace cool_calc
                 double result = a + b;
                 Console.WriteLine($"{a} + {b} = {result}");
             }
+            else if (operation == "-")
+            {
+                double result = a - b;
+                Console.WriteLine($"{a} - {b} = {result}");
+            }
             else
             {
                 Console.WriteLine("Неверный ввод!");
